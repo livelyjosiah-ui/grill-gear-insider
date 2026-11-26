@@ -1,6 +1,10 @@
 {
   "rewrites": [
     { "source": "/top-6-brushes-of-2026", "destination": "/index.html" },
-    { "source": "/top-6-brushes-of-2026/", "destination": "/index.html" }
+    { "source": "/top-6-brushes-of-2026/", "destination": "/index.html" },
+    { "source": "/au/best-bbq-brushes-2026", "destination": "/au/best-bbq-brushes-2026/index.html" },
+    { "source": "/au/best-bbq-brushes-2026/", "destination": "/au/best-bbq-brushes-2026/index.html" },
+    { "source": "/au/why-i-switched", "destination": "/au/why-i-switched/index.html" },
+    { "source": "/au/why-i-switched/", "destination": "/au/why-i-switched/index.html" }
   ]
 }
